@@ -1,6 +1,5 @@
 Welcome to the VRContentExamples wiki!
 
-### Resources ###
-***
-* Documentation
+## Resources 
+* **[Documentation](https://github.com/mitchemmc/VRContentExamples/wiki/Documentation)**
 
