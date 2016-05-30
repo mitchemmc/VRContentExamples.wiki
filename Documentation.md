@@ -1,6 +1,6 @@
 ## Documentation
 
-* **[Trace Interaction Level](https://github.com/mitchemmc/VRContentExamples/wiki/Documentation/_edit#trace-interaction)**
+* **[Trace Interaction Level](https://github.com/mitchemmc/VRContentExamples/wiki/Documentation/#trace-interaction)**
 
 ***
 
@@ -70,3 +70,22 @@ Functions:
 * **DoesHoverBubble** - Returns whether the widget bubbles its hover state.
 * **DoesPressBubble** - Returns whether the widget bubbles its press state.
 * **bIsHovered** - Returns whether the widget is currently hovered.
+
+##Structures
+
+**TraceTableItemStruct** - Contains all the variables to define a TraceTableItem.
+
+Variables:
+* **Padding** - The padding around the table item.
+* **Text** - The text to display on the table item.
+* **Height** - The height of the table item.
+* **OverrideStyle** - Whether to override the default style for the table item.
+* **Style** - The override style if override style is true. 
+* **ActivatedStyle** - The activated style if override style is true.
+* **OverrideFont** - Whether to override the default font.
+* **Font** - The font if override font is true.
+
+**WidgetArray** - Used for creating an array of widget arrays (2D widget array) to handle widget buckets.
+
+Variables:
+* **Widgets** - The widgets in this widget array
