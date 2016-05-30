@@ -4,9 +4,9 @@
 
 ***
 
-##Trace Interaction
+#Trace Interaction
 
-###Examples provided
+##Examples provided
 
 1a. **Basic Trace Interaction** - This demonstrates basic object interaction with the trace interface. The blocks will colour themselves depending on the interaction method and the arrow will point in the direction of the hit.
 
@@ -20,16 +20,53 @@
 
 1f. **Advanced Teleport Area** - An modifiable spline that automatically triangulates and creates a custom mesh for the user to teleport on to. To use simply select the actor and right click on the spline then add a spline point. The blueprint will handle rest for you.
 
-###Enums
+##Enums
 
 **InteractionTraceTypes** - contains the trace types
 
-###Function Libraries
+##Function Libraries
 
 **TraceWidgetFunctionLibrary**  - Contains common functions for trace widgets
+
 Functions:
 * **FindWidgetUnderPosition** - Finds all widgets under a position in the widgets local coordinate space. At this stage it only supports Canvas Panel Elements as a root widget. Returns the widgets as well as the widgets grouped by their z-index's.
 * **GetTopmostWidget** - Returns the topmost widget according to their z-index's, currently only supports canvas panel slots.
 * **ParentWidgetSpaceToChildSpace** - Converts a 2D position in the parent's space and makes it relative to the child widget.
-* **WorldSpaceToWidgetSpace** - Converts a 3D world space coordinate into a 2D Widget space coordinate
-* **GetCanvasChildren** - Finds all the children of a canvas panel widget, can optionally compute the children recursively
+* **WorldSpaceToWidgetSpace** - Converts a 3D world space coordinate into a 2D Widget space coordinate.
+* **GetCanvasChildren** - Finds all the children of a canvas panel widget, can optionally compute the children recursively.
+
+##Interfaces
+
+**TraceInteractionInterface** - Contains the functions a interactable object can implement, used with blueprint actors.
+
+Functions:
+* **TraceEnter** - Triggered when a trace first hits an object.
+* **TraceLeave** - Triggered when a trace leaves an object.
+* **TraceOver** - Triggered whenever a trace hits any new component of the object.
+* **TraceOut** - Triggered when a trace leaves a component.
+* **TraceMove** - Triggered whenever a hit is moved on an object. (Note this function is pass-by-reference and hence cannot make changes to a implementing blueprint).
+* **TraceDown** - Triggered whenever an input has been held down.
+* **TraceUp** - Triggered whenever an input has been released.
+
+**TraceMenuInteractionInterface** - Contains the functions for interacting with a menu widget from a blueprint.
+
+Functions:
+* **TraceMove** - Called whenever the trace is moved across the widget.
+* **TraceDown** - Called whenever an input has been pressed down on the widget.
+* **TraceUp** - Called whenever an input has been pressed up on the widget.
+* **TraceEnter** - Called whenever a trace enters the widget.
+* **TraceLeave** - Called whenever a trace leaves the widget.
+* **SetSize** - Used to updating the size variable of the widget (needed for functions that require the widget size in world space).
+* **GetWidgetByName** - Can be implemented to get a widget by name, this gets rid of the need to cast to a specific widget.
+
+**TraceMenuClickableInterface** - Contains the functions for a clickable trace widget.
+
+Functions:
+* **Hovered** - Called whenever a clickable widget is hovered.
+* **Unhovered** - Called whenever a cliackable widget is un-hovered
+* **Pressed** - Called whenever a cliackable widget has been pressed
+* **Released** - Called whenever a cliackable widget has been released
+* **Moved** - Called whenever a cliackable widget has had a trace move on top of it.
+* **DoesHoverBubble** - Returns whether the widget bubbles its hover state.
+* **DoesPressBubble** - Returns whether the widget bubbles its press state.
+* **bIsHovered** - Returns whether the widget is currently hovered.
