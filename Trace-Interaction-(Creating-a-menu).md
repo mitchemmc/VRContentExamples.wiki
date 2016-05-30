@@ -78,3 +78,55 @@ The Trace Menu Widget comes with a few variables we can change
 
 * To make this button a little less boring when we test it later we'll set its hovered tint to orange. This will give the button an orange tint when we hover over it
 * **! If you haven't noticed so far, the changes we make on these custom widgets won't be displayed in realtime. This unfortunately is due to the lack of a construction script for widgets** 
+
+
+### The Menu Blueprint
+
+UMG and widgets exist in 2D space, to get the widget into the world and hence 3D space we'll need to create a new blueprint that will allow us place it in the world.
+
+![](https://drive.google.com/uc?id=0B6lHn83hV_KOYUVnUktVYVFCWEU)
+
+* We'll create a new blueprint actor based off of Trace3DMenu, this is a blueprint that implements various functions that will translate 3D traces from our Pawn into its Widget Component
+
+![](https://drive.google.com/uc?id=0B6lHn83hV_KON0k5SE5yVEFjYUE)
+
+1. Once we've created our blueprint select the inherited Widget Component
+1. Once selected we can select which menu it will show
+1. select our widget we created in the previous section
+
+![](https://drive.google.com/uc?id=0B6lHn83hV_KOYTQ5SmFySVNwRWc)
+
+1. Move to the event graph to set up some basic interaction
+1. Make sure that we can see the inherited variables
+1. Drag our menu widget from our variables into the graph
+
+![](https://drive.google.com/uc?id=0B6lHn83hV_KOR3RpQ0JYb1I1VE0)
+
+* To use our menu we need to wait until it's initialised, luckily I've set up a function that is run once this is the case. Right click and get a reference to the Event Menu Initialised event
+
+![](https://drive.google.com/uc?id=0B6lHn83hV_KOVWVFd3ZVNERQbDQ)
+
+1. Drag off of menu widget and call the interface function Get Widget By Name, this function will return a widget with the given name (Make sure to put in the name we took note off in the previous section)
+1. Next we cast to our Trace Button widget, this will allow us to assign events to the buttons delegates
+1. Assign to the On Clicked delegate of our button, this will create an event that will be run every time the button is clicked
+
+![](https://drive.google.com/uc?id=0B6lHn83hV_KOWWpJUDFHaWZqcUE)
+
+* Once we have the event we can do what ever we need with the button
+
+Now all we need to do to see our working menu is drag our menu blueprint into our level, making sure that we are using a version of our TraceInteractionPawn
+
+![](https://drive.google.com/uc?id=0B6lHn83hV_KOWVRObFV3TVNIczQ)
+
+1. As you can see a message is now printed when the button is clicked
+1. Also the menu turns orange when the button is hovered
+
+![](https://drive.google.com/uc?id=0B6lHn83hV_KORGZPbVVNY1pYcmM)
+
+1. Create a similar flow to the getting the Trace Button to get the TraceTable
+1. The OnClicked of a TraceTable returns the individual menu item that was clicked
+1. We simply print the text of the menu item
+
+![](https://drive.google.com/uc?id=0B6lHn83hV_KObWFXcXpqdmN0S0E)
+
+* As we can see clicking on a menu item will now print its text
