@@ -1,4 +1,4 @@
 ## Documentation
 
-* **[Trace Interaction Level](https://github.com/mitchemmc/VRContentExamples/wiki/Documentation/#trace-interaction)**
+* **[Trace Interaction Level](https://github.com/mitchemmc/VRContentExamples/wiki/Trace-Interaction)**
 
