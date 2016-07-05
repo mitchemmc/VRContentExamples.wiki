@@ -3,6 +3,7 @@
 ##Tutorials
 
 * **[Creating a Menu](https://github.com/mitchemmc/VRContentExamples/wiki/Trace-Interaction-(Creating-a-menu))**
+* **[Adding Trace Interaction to your own Project](https://github.com/mitchemmc/VRContentExamples/wiki/Trace-Interaction-(Adding-it-to-your-own-project))**
 
 ##Examples provided
 
