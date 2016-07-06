@@ -4,7 +4,7 @@
 
 * **[Creating a Pickup-able Blueprint](https://github.com/mitchemmc/VRContentExamples/wiki/World-Interaction-(Basic-Pickupable-Blueprint))**
 * **[Handling Collision on Pickup](https://github.com/mitchemmc/VRContentExamples/wiki/World-Interaction-(Handling-Collision-on-Pickup))**
-
+* **[Override Input on a per Object Basis](https://github.com/mitchemmc/VRContentExamples/wiki/World-Interaction-(Override-Input-On-a-per-Object-Basis))**
 
 ##Examples provided
 
