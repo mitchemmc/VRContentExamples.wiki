@@ -38,6 +38,8 @@ To make sure we can pickup the object once we have dropped it we should disable 
 
 And that's it, that's a basic pickup-able object.
 
-You will notice that it does not respond to collision if you are looking for one workaround for that check out the Drop on Overlap tutorial.
+You will notice that it does not respond to collision if you are looking for one workaround for that check out the [Drop Overlap Tutorial](https://github.com/mitchemmc/VRContentExamples/wiki/World-Interaction-(Handling-Collision-on-Pickup)).
 
 For another extension we can override the drop event when we pickup the object, to do this check out the Overriding Pickup-able event tutorial.
+
+-Mitch
