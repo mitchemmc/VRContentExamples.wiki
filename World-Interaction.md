@@ -2,7 +2,7 @@
 
 ##Tutorials
 
-* **[Creating a Pickup-able Blueprint](https://github.com/mitchemmc/VRContentExamples/wiki/World-Interaction-(Basic-Pickup-able-Blueprint))**
+* **[Creating a Pickup-able Blueprint](https://github.com/mitchemmc/VRContentExamples/wiki/World-Interaction-(Basic-Pickupable-Blueprint))**
 
 ##Examples provided
 
