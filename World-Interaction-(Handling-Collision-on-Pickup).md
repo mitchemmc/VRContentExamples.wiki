@@ -28,3 +28,5 @@ Lastly we need to make sure that any static object has "Generate Overlap Events"
 And that's it.
 
 For another extension we can override the drop event when we pickup the object, to do this check out the Overriding Pickup-able event tutorial.
+
+-Mitch
