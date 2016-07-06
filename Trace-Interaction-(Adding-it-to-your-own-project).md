@@ -31,3 +31,5 @@ Lastly if you need to change the settings during run time there are some functio
 
 
 And that's it, feel free to chuck any of the blueprints shown in the Trace Interaction level into your own experiences and start interacting with them.
+
+-Mitch
