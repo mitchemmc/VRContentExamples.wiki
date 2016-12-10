@@ -2,6 +2,7 @@
 
 ##Tutorials
 
+###Depreciated
 * **[Creating a Pickup-able Blueprint](https://github.com/mitchemmc/VRContentExamples/wiki/World-Interaction-(Basic-Pickupable-Blueprint))**
 * **[Handling Collision on Pickup](https://github.com/mitchemmc/VRContentExamples/wiki/World-Interaction-(Handling-Collision-on-Pickup))**
 * **[Override Input on a per Object Basis](https://github.com/mitchemmc/VRContentExamples/wiki/World-Interaction-(Override-Input-On-a-per-Object-Basis))**
@@ -10,7 +11,7 @@
 
 1a. **Physics Actor Pickup** - This examples shows picking up Static Mesh Actors. Use the Grip Buttons to pickup and throw static meshes. To add your own simply add a mesh to the level and set it's simulate physics to be true.
 
-1b. **Blueprint Actor Pickup** - This examples shows picking up Blueprint Actors. To enable picking up of blueprints they must implement the World Interactable and Pickupable Interfaces. It also shows overriding the default drop event with the green cube.
+1b. **Door** - This Example shows a swinging door
 
 1c. **Drawers** - This examples shows an example of a simple set of drawers.
 
@@ -19,6 +20,8 @@
 1e. **Slider** - This example shows you how a slider object could be setup, slide the slider to the desired setting and push the button to activate.
 
 1f. **Cartridge** - This example shows you how a cartridge object could be setup, Insert the cartridge into the slot to change the text.
+
+1g. **Whiteboard** - This example shows you an interactive whiteboard using UE4 4.13 features
 
 ##Enums
 
@@ -42,19 +45,15 @@ Functions:
 
 ##Interfaces
 
-**Pickupable Interface** - Contains the functions to pickup an object
-
-Functions:
-* **OnPickup** - Triggered when this object is picked up
-* **OnDrop** - Triggered when this object is dropped
-* **ShouldSnapToInteractor** - Tells the interactor whether this object should snap to the interactor when picked up
-
-**World Interactabble Interface** - Contains the functions for interacting with an object in the world
+**World Interactive Interface** - Contains the functions for interacting with an object in the world
 
 Functions:
 * **OnHover** - Called whenever the interactor is hovered over the implementing object.
 * **OnUnhover** - Called whenever an interactor is unhovered over the previously hovered object.
-* **OnUse** - Called whenever an intercator has used the hovered object.
+* **OnUsePressed** - Called whenever an interactor has used the hovered object.
+* **OnUseReleased** - Called whenever an interactor has used the hovered object.
+* **OnPickupPressed** - Called when an interactor has pressed the pickup button.
+* **OnPickupReleased** - Called when an interactor has released the pickup button.
 * **OnDrag** - Called every tick when the interactor is dragging this object.
 * **OnDragStart** - Called when an interactor starts a drag on this object.
 * **OnDragEnd** - Called when an interactor ends dragging on this object.
@@ -69,4 +68,3 @@ Variables:
 
 ##Helper Objects
 
-**Input Consumer** - Allows the user to consume specific input at run time
